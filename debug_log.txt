@@ -1,0 +1,38 @@
+
+> taller-persistencia-y-logica@0.0.1 start:dev
+> nest start --watch
+
+[2J[3J[H[[90m4:02:46 p.m.[0m] Starting compilation in watch mode...
+
+[[90m4:02:53 p.m.[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 2600  - [39m28/04/2026, 4:02:57 p.m. [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[31m[Nest] 2600  - [39m28/04/2026, 4:02:57 p.m. [31m  ERROR[39m [38;5;3m[ExceptionHandler] [39mTypeError: Cannot read properties of undefined (reading 'metatype')
+    at DiscoverableMetaHostCollection.getMetaKeyByInstanceWrapper [90m(C:\Users\Dell\OneDrive - Universidad de los andes\Semestres\Sexto Semestre\Programacion con Tecnologias Web\Talleres\taller-persistencia-y-logica\[39mnode_modules\[4m@nestjs\core[24m\discovery\discoverable-meta-host-collection.js:79:25[90m)[39m
+    at DiscoverableMetaHostCollection.inspectInstanceWrapper [90m(C:\Users\Dell\OneDrive - Universidad de los andes\Semestres\Sexto Semestre\Programacion con Tecnologias Web\Talleres\taller-persistencia-y-logica\[39mnode_modules\[4m@nestjs\core[24m\discovery\discoverable-meta-host-collection.js:53:56[90m)[39m
+    at DiscoverableMetaHostCollection.inspectProvider [90m(C:\Users\Dell\OneDrive - Universidad de los andes\Semestres\Sexto Semestre\Programacion con Tecnologias Web\Talleres\taller-persistencia-y-logica\[39mnode_modules\[4m@nestjs\core[24m\discovery\discoverable-meta-host-collection.js:21:21[90m)[39m
+    at NestContainer.addProvider [90m(C:\Users\Dell\OneDrive - Universidad de los andes\Semestres\Sexto Semestre\Programacion con Tecnologias Web\Talleres\taller-persistencia-y-logica\[39mnode_modules\[4m@nestjs\core[24m\injector\container.js:167:76[90m)[39m
+    at DependenciesScanner.insertProvider [90m(C:\Users\Dell\OneDrive - Universidad de los andes\Semestres\Sexto Semestre\Programacion con Tecnologias Web\Talleres\taller-persistencia-y-logica\[39mnode_modules\[4m@nestjs\core[24m\scanner.js:240:35[90m)[39m
+    at [90mC:\Users\Dell\OneDrive - Universidad de los andes\Semestres\Sexto Semestre\Programacion con Tecnologias Web\Talleres\taller-persistencia-y-logica\[39mnode_modules\[4m@nestjs\core[24m\scanner.js:123:18
+    at Array.forEach (<anonymous>)
+    at DependenciesScanner.reflectProviders [90m(C:\Users\Dell\OneDrive - Universidad de los andes\Semestres\Sexto Semestre\Programacion con Tecnologias Web\Talleres\taller-persistencia-y-logica\[39mnode_modules\[4m@nestjs\core[24m\scanner.js:122:19[90m)[39m
+    at DependenciesScanner.scanModulesForDependencies [90m(C:\Users\Dell\OneDrive - Universidad de los andes\Semestres\Sexto Semestre\Programacion con Tecnologias Web\Talleres\taller-persistencia-y-logica\[39mnode_modules\[4m@nestjs\core[24m\scanner.js:103:18[90m)[39m
+    at async DependenciesScanner.scan [90m(C:\Users\Dell\OneDrive - Universidad de los andes\Semestres\Sexto Semestre\Programacion con Tecnologias Web\Talleres\taller-persistencia-y-logica\[39mnode_modules\[4m@nestjs\core[24m\scanner.js:32:9[90m)[39m
+[2J[3J[H[[90m4:04:45 p.m.[0m] File change detected. Starting incremental compilation...
+
+[[90m4:04:45 p.m.[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 14500  - [39m28/04/2026, 4:04:49 p.m. [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[31m[Nest] 14500  - [39m28/04/2026, 4:04:49 p.m. [31m  ERROR[39m [38;5;3m[ExceptionHandler] [39mTypeError: Cannot read properties of undefined (reading 'metatype')
+    at DiscoverableMetaHostCollection.getMetaKeyByInstanceWrapper [90m(C:\Users\Dell\OneDrive - Universidad de los andes\Semestres\Sexto Semestre\Programacion con Tecnologias Web\Talleres\taller-persistencia-y-logica\[39mnode_modules\[4m@nestjs\core[24m\discovery\discoverable-meta-host-collection.js:79:25[90m)[39m
+    at DiscoverableMetaHostCollection.inspectInstanceWrapper [90m(C:\Users\Dell\OneDrive - Universidad de los andes\Semestres\Sexto Semestre\Programacion con Tecnologias Web\Talleres\taller-persistencia-y-logica\[39mnode_modules\[4m@nestjs\core[24m\discovery\discoverable-meta-host-collection.js:53:56[90m)[39m
+    at DiscoverableMetaHostCollection.inspectProvider [90m(C:\Users\Dell\OneDrive - Universidad de los andes\Semestres\Sexto Semestre\Programacion con Tecnologias Web\Talleres\taller-persistencia-y-logica\[39mnode_modules\[4m@nestjs\core[24m\discovery\discoverable-meta-host-collection.js:21:21[90m)[39m
+    at NestContainer.addProvider [90m(C:\Users\Dell\OneDrive - Universidad de los andes\Semestres\Sexto Semestre\Programacion con Tecnologias Web\Talleres\taller-persistencia-y-logica\[39mnode_modules\[4m@nestjs\core[24m\injector\container.js:167:76[90m)[39m
+    at DependenciesScanner.insertProvider [90m(C:\Users\Dell\OneDrive - Universidad de los andes\Semestres\Sexto Semestre\Programacion con Tecnologias Web\Talleres\taller-persistencia-y-logica\[39mnode_modules\[4m@nestjs\core[24m\scanner.js:240:35[90m)[39m
+    at [90mC:\Users\Dell\OneDrive - Universidad de los andes\Semestres\Sexto Semestre\Programacion con Tecnologias Web\Talleres\taller-persistencia-y-logica\[39mnode_modules\[4m@nestjs\core[24m\scanner.js:123:18
+    at Array.forEach (<anonymous>)
+    at DependenciesScanner.reflectProviders [90m(C:\Users\Dell\OneDrive - Universidad de los andes\Semestres\Sexto Semestre\Programacion con Tecnologias Web\Talleres\taller-persistencia-y-logica\[39mnode_modules\[4m@nestjs\core[24m\scanner.js:122:19[90m)[39m
+    at DependenciesScanner.scanModulesForDependencies [90m(C:\Users\Dell\OneDrive - Universidad de los andes\Semestres\Sexto Semestre\Programacion con Tecnologias Web\Talleres\taller-persistencia-y-logica\[39mnode_modules\[4m@nestjs\core[24m\scanner.js:103:18[90m)[39m
+    at async DependenciesScanner.scan [90m(C:\Users\Dell\OneDrive - Universidad de los andes\Semestres\Sexto Semestre\Programacion con Tecnologias Web\Talleres\taller-persistencia-y-logica\[39mnode_modules\[4m@nestjs\core[24m\scanner.js:32:9[90m)[39m
+¨Desea terminar el trabajo por lotes (S/N)? 
+^C
